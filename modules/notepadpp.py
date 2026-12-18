@@ -4,7 +4,6 @@ import urllib
 from datetime import date
 from urllib.error import URLError, HTTPError
 import requests
-from gnupg import string_types
 
 download_url = 'https://notepad-plus-plus.org/downloads/'
 app_name = "notepad++".lower()
