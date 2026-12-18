@@ -11,9 +11,9 @@ The following sequence diagram shows the process of the aid-crawlers components:
 
 # Requirements
 For running the aid-crawler you have to install the python libraries and some os specific components. For more informations take a look at 
-* [Build for MacOSX](./doc/BUILD_MACOSX.md).
-* [Build for Ubuntu](./doc/BUILD_UBUNTU.md).
-* [Build for Windows](./doc/BUILD_WINDOWS.md).
+* [Build for MacOSX](./doc/BUILD.macOSX.md).
+* [Build for Ubuntu](./doc/BUILD.linux.md).
+* [Build for Windows](./doc/BUILD.windows.md).
 
 # Testing or debugging
 For tetsing purposes there is a REST API implemented with [Swagger](https://swagger.io/open-source/swagger-ui/). 
