@@ -42,8 +42,8 @@ CRAWLER_MODULE_WHITELIST = list()
 
 # Here you can define a black list of modules that will not be crawled.
 # It overwrites the white list.
-CRAWLER_MODULE_BLACKLIST = list()
-#CRAWLER_MODULE_BLACKLIST = ['sqldeveloper']
+#CRAWLER_MODULE_BLACKLIST = list()
+CRAWLER_MODULE_BLACKLIST = ['sqldeveloper', 'sysinternal_utilities']
 
 def print_settings():
     LOGGER = logging.getLogger(__name__)
